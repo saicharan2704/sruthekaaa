@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #e91e63;
+    }
+
+    #message, #thankyou {
+      display: none;
+      background-color: #fff;
+      padding: 20px;
+      margin-top: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 60%;
+      max-width: 300px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .error {
+      color: red;
+      margin-top: 10px;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.8rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hey you! 💗</h1>
+  <p>What’s your sweet name?</p>
+
+  <input type="text" id="nameInput" placeholder="Enter your name" />
+  <br>
+  <button onclick="checkName()">Submit</button>
+  <p class="error" id="errorMsg"></p>
+
+  <div id="message">
+    <h2>💖 Happy International Girlfriend’s Day, Sruthekaa 💖</h2>
+    <p>Hey Sruthekaa,</p>
+
+    <p>I know we haven’t been in the best place lately, and maybe things have felt a bit off.  
+    But even through that, I still see how strong, kind, and amazing you are.  
+    You light up my days and bring peace to my chaos.</p>
+
+    <p>Thank you for your love, your patience, your smile, and for always being you.  
+    Even on the hard days, I want you to know I’m here — ready to learn, to grow, and to keep loving you.</p>
+
+    <p>– Sai</p>
+  </div>
+
+  <div id="thankyou">
+    <p><strong>P.S.</strong></p>
+    <p>That letter you gave me this morning… it honestly meant a lot.  
+    I didn’t expect it, and I could feel how much thought and love you put into it.  
+    Reading it made me smile, and it stayed in my mind the whole day.</p>
+
+    <p>Thank you for taking the time to write that.  
+    It really made me feel special. 💌</p>
+  </div>
+
+  <footer>
+    Made with love by Sai 💗
+  </footer>
+
+  <script>
+    function checkName() {
+      const name = document.getElementById("nameInput").value.trim().toLowerCase();
+      const errorMsg = document.getElementById("errorMsg");
+      const message = document.getElementById("message");
+      const thankyou = document.getElementById("thankyou");
+
+      if (name === "sruthekaa") {
+        errorMsg.textContent = "";
+        message.style.display = "block";
+        thankyou.style.display = "block";
+      } else {
+        message.style.display = "none";
+        thankyou.style.display = "none";
+        errorMsg.textContent = "Hmm... that’s not quite right 💗";
+      }
+    }
+  </script>
+
+</body>
+</html>
